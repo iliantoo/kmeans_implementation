@@ -1,0 +1,18 @@
+[project]
+name = "kmeans-implementation"
+version = "0.1.0"
+description = "K-Means from scratch (NumPy) comparé à scikit-learn, avec la méthode du coude"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "notebook>=7.6.5",
+]
